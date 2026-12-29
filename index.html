@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Petualangan Gaya &amp; Gerak — IPAS Kelas V (STEM)</title>
+  <meta name="description" content="Game edukasi interaktif materi Gaya dan Gerak untuk IPAS Kelas V SD berbasis pendekatan STEM: dilengkapi modul bahan ajar, simulasi interaktif, latihan soal, dan evaluasi pilihan ganda." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <button class="brand" id="btn-home-brand" type="button" title="Kembali ke Beranda">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="28" height="28" fill="none">
+            <rect x="2" y="2" width="32" height="32" rx="10" fill="#1d4ed8"/>
+            <path d="M9 22h14l-3.5-4.5M23 22l-3.5 4.5" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="13" cy="13" r="4" fill="#34d399"/>
+            <path d="M21 11l6 2-3.5 4" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Gaya &amp; Gerak</strong>
+          <small>IPAS Kelas V • STEM</small>
+        </span>
+      </button>
+
+      <nav class="nav-tabs" aria-label="Menu Utama">
+        <button class="nav-tab active" data-view="home" type="button">🏠 Beranda</button>
+        <button class="nav-tab" data-view="modul" type="button">📘 Modul</button>
+        <button class="nav-tab" data-view="latihan" type="button">🎮 Latihan</button>
+        <button class="nav-tab" data-view="evaluasi" type="button">📝 Evaluasi</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="score-pill" id="star-pill" title="Total bintang yang dikumpulkan">
+          <span>⭐</span>
+          <strong id="total-stars">0</strong>
+        </div>
+        <button class="icon-btn" id="btn-sound" type="button" aria-label="Aktifkan atau matikan suara" title="Suara Efek">🔊</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="container" id="app-main">
+    <!-- Dynamic views rendered by js/app.js -->
+  </main>
+
+  <!-- Modal / Toast Host -->
+  <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <footer class="site-footer no-print">
+    <p><strong>Petualangan Gaya &amp; Gerak</strong> — Media Belajar Interaktif IPAS Kelas V SD (Kurikulum Merdeka) • Pendekatan <strong>STEM</strong> (Science, Technology, Engineering, Mathematics)</p>
+  </footer>
+
+  <script src="js/audio.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/simulations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
